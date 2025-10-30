@@ -1,0 +1,297 @@
+ @import url("https://fonts.google.com/specimen/Bebas+Neue");
+
+
+
+ body {
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+ }
+
+ h1 {
+     font-family: "bebas neue", cursive;
+     font-size: 250px;
+     text-align: center;
+     margin-top: 120;
+     padding: 0%;
+     color: rgb(235, 6, 128);
+ }
+
+ h2 {
+     font-family: "Relation-one", sans-serif;
+     font-size: 250px;
+     text-align: center;
+     color: rgb(47, 194, 96);
+     margin-top: -180;
+
+
+ }
+
+ .fotoster {
+     position: absolute;
+     top: 510;
+     right: 180;
+
+ }
+
+ .rozester {
+     position: absolute;
+     top: 590;
+     right: 160;
+ }
+
+ h3 {
+     font-family: "bebas neue", cursive;
+     color: rgb(255, 7, 152);
+ }
+
+ body {
+     background-color: rgb(255, 224, 238);
+     margin: 0%;
+     padding: 0%;
+ }
+
+ nav {
+     background-color: none;
+     padding: 20px;
+     text-align: right;
+     font-family: "helvetica", regular;
+
+
+ }
+
+ h4 {
+     font-family: "Relation-one", sans-serif;
+     color: #1c5c31;
+     text-align: center;
+
+ }
+
+ nav a {
+     color: rgb(222, 52, 148);
+     margin: 0 15px;
+     text-decoration: dotted;
+ }
+
+ nav a:hover {
+     text-decoration: underline;
+     color: rgb(255, 155, 208)
+ }
+
+ section {
+     padding: 20px;
+ }
+
+ p {
+     font-size: 15px;
+ }
+
+ h1 {
+     margin-bottom: -10px;
+ }
+
+ p {
+     color: rgb(255, 53, 157)
+ }
+
+ p {
+     margin-left: 50px;
+ }
+
+ .bg-groen {
+     background: #128c3b;
+     padding-bottom: 100;
+     padding-top: 0;
+ }
+
+ .bg-groen h3 {
+     color: #ffaad3
+ }
+
+ .bg-groen h3 {
+     font-size: 100;
+     text-align: center;
+
+ }
+
+ .bg-groen p {
+     font-size: 18;
+     color: white;
+
+ }
+
+ .bg-groen img {
+     margin: 50;
+ }
+
+ .tekst-box p {
+     width: 300;
+     position: relative;
+     top: -50px;
+     right: 100;
+     left: 200;
+ }
+
+ .bg-groen h4 {
+     font-size: 100;
+     margin-top: -190;
+     color: #d90777;
+ }
+
+ .foto-rechts {
+     float: right;
+     margin-left: 20px;
+     position: absolute;
+     top: 940;
+     right: 500;
+     left: 700;
+ }
+
+ .foto-rechts {
+     width: 350;
+     height: 350;
+     object-fit: cover;
+     border-radius: 5%;
+
+ }
+
+ .monogram h3 {
+     text-align: center;
+     font-size: 100;
+     color: #ff70b8;
+ }
+
+ .monogram h4 {
+     font-size: 100;
+     margin-top: -190;
+     color: #1c5c31;
+ }
+
+ .tekst-monogram p {
+     width: 300;
+     position: relative;
+     top: 0;
+     right: 0;
+     left: 700;
+ }
+
+ .monogram img {
+     position: relative;
+     left: 150;
+     top: -200;
+
+ }
+
+ .bg-roze {
+     background-color: #ffaad3;
+
+     margin-top: 0;
+ }
+
+ .character h3 {
+     text-align: center;
+     font-size: 100;
+     color: #128c3b;
+     margin-top: 0;
+ }
+
+ .character h4 {
+     font-size: 100;
+     color: #ff70b8;
+     margin-top: -190;
+ }
+
+
+ .character img {
+     width: 300;
+     margin-left: 300;
+     margin-top: -250;
+ }
+
+ .tekst-character p {
+     width: 300;
+     position: relative;
+     top: 0;
+     right: 0;
+     left: 700;
+
+ }
+
+
+ .cover h3 {
+     font-size: 100;
+     text-align: center;
+
+ }
+
+ .cover h4 {
+     text-align: center;
+     font-size: 100;
+     margin-top: -199;
+     color: #128c3b;
+ }
+
+ .cover img {
+     margin-left: 750;
+     margin-top: -100;
+     width: 300;
+
+ }
+
+ .tekst-vak p {
+     width: 300;
+     position: relative;
+     top: -350;
+     right: 0;
+     left: 100;
+
+ }
+
+ .bg-footer {
+     background-color: #d90777;
+ }
+
+ .footer {
+     color: #ffffff;
+     text-decoration: underline;
+     margin-top: -50;
+     padding: 90;
+     line-height: 3;
+
+ }
+
+ .footer img {
+     margin-left: 900;
+     margin-top: -140;
+     width: 150;
+ }
+
+ .footer a:visited {
+     color: #ffffff;
+ }
+
+ .footer a:hover {
+     color: #128c3b;
+ }
+
+ .ster {
+     position: absolute;
+     top: 1650;
+     left: 360;
+ }
+
+ .groenester {
+     position: absolute;
+     top: 1555;
+     left: 290;
+ }
+
+ .rzster {
+     position: absolute;
+     top: 3150;
+     left: 395;
+ }
+
+ .grster {
+     position: absolute;
+     top: 3050;
+     left: 350;
+ }
